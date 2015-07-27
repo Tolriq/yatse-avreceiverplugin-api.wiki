@@ -6,6 +6,8 @@ You can either clone this repository and generate an aar file (```gradlew :api:b
 
 Or you can clone this repository and edit the sample plugin to have a working base to start with.
 
+Currently aar files does not allows automatic javadocs loading.
+
 ## Minimal setup
 
 A working plugin needs :
