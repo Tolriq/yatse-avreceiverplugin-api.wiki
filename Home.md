@@ -2,7 +2,7 @@
 
 Current stable API version : **1.0**
 
-Current beta API version : **none*
+Current beta API version : **none**
 
 See the documentation for the corresponding API version.
 
