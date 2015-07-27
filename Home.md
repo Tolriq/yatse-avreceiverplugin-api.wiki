@@ -6,4 +6,4 @@ Current beta API version : **none**
 
 See the documentation for the corresponding API version.
 
-* [Version 1.0](https://github.com/Tolriq/yatse-avreceiverplugin-api/wiki/API_V1)
+* [Version 1.0](https://github.com/Tolriq/yatse-avreceiverplugin-api/wiki/API-Version-1.0)
